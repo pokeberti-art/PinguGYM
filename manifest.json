@@ -1,0 +1,17 @@
+{
+  "name": "PinguGym",
+  "short_name": "PinguGym",
+  "description": "Allenamento per pole dance e dieta su misura — by DragonDav30",
+  "lang": "it",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08050f",
+  "theme_color": "#0e0816",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
